@@ -85,6 +85,14 @@ Here is the image generated using the prompt above:
 
 ---
 
+## 🎬 Google Flow Video Generation Remarks (Credit-Saving Guide)
+
+**Credit Budget Note:** 
+
+Assuming a **50 daily free credits** allowance on Google Flow and **10 credits per 10-second video**, so, treat every prompt as a "first-take" render and lock the visuals before spending video credits.
+
+---
+
 ## 💡 Usage Tips
 
 *   **Aspect Ratio:** This prompt is optimized for a vertical (9:16) aspect ratio, ideal for mobile wallpapers or social media stories, and if a landscape image is required, you can change the final line to --ar 16:9.
